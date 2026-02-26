@@ -1,0 +1,10 @@
+C:\Users\HİBE\Source\Repos\ATM oluşturma\ATM oluşturma\Sinama-Büfe-Satış\Sinama-Büfe-Satış\bin\Debug\Sinama-Büfe-Satış.exe.config
+C:\Users\HİBE\Source\Repos\ATM oluşturma\ATM oluşturma\Sinama-Büfe-Satış\Sinama-Büfe-Satış\bin\Debug\Sinama-Büfe-Satış.exe
+C:\Users\HİBE\Source\Repos\ATM oluşturma\ATM oluşturma\Sinama-Büfe-Satış\Sinama-Büfe-Satış\bin\Debug\Sinama-Büfe-Satış.pdb
+C:\Users\HİBE\Source\Repos\ATM oluşturma\ATM oluşturma\Sinama-Büfe-Satış\Sinama-Büfe-Satış\obj\Debug\Sinama-Büfe-Satış.csproj.AssemblyReference.cache
+C:\Users\HİBE\Source\Repos\ATM oluşturma\ATM oluşturma\Sinama-Büfe-Satış\Sinama-Büfe-Satış\obj\Debug\Sinama_Büfe_Satış.Form1.resources
+C:\Users\HİBE\Source\Repos\ATM oluşturma\ATM oluşturma\Sinama-Büfe-Satış\Sinama-Büfe-Satış\obj\Debug\Sinama_Büfe_Satış.Properties.Resources.resources
+C:\Users\HİBE\Source\Repos\ATM oluşturma\ATM oluşturma\Sinama-Büfe-Satış\Sinama-Büfe-Satış\obj\Debug\Sinama-Büfe-Satış.csproj.GenerateResource.cache
+C:\Users\HİBE\Source\Repos\ATM oluşturma\ATM oluşturma\Sinama-Büfe-Satış\Sinama-Büfe-Satış\obj\Debug\Sinama-Büfe-Satış.csproj.CoreCompileInputs.cache
+C:\Users\HİBE\Source\Repos\ATM oluşturma\ATM oluşturma\Sinama-Büfe-Satış\Sinama-Büfe-Satış\obj\Debug\Sinama-Büfe-Satış.exe
+C:\Users\HİBE\Source\Repos\ATM oluşturma\ATM oluşturma\Sinama-Büfe-Satış\Sinama-Büfe-Satış\obj\Debug\Sinama-Büfe-Satış.pdb
